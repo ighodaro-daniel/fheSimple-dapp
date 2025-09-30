@@ -1,7 +1,7 @@
-# FHEVM Hardhat Template
+# private smart contract lottery build with solidity and FHE (fully hormormophic encryption)
 
-A Hardhat-based template for developing Fully Homomorphic Encryption (FHE) enabled Solidity smart contracts using the
-FHEVM protocol by Zama.
+A solidity based smart contract lottery that implement FHE which focuses on privacy
+- owner can set a lottery number by inputing the uint data types  which is then converted to euint data types,  this data types  encrypts the uint data type on the blockchain 
 
 ## Quick Start
 
