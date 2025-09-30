@@ -24,7 +24,7 @@ const config: HardhatUserConfig = {
   },
   etherscan: {
     apiKey: {
-      sepolia: vars.get("ETHERSCAN_API_KEY", ""),
+      sepolia: "",
     },
   },
   gasReporter: {
@@ -49,13 +49,13 @@ const config: HardhatUserConfig = {
       url: "http://localhost:8545",
     },
     sepolia: {
-      accounts: {
+      accounts: [] /**{
         mnemonic: MNEMONIC,
         path: "m/44'/60'/0'/0/",
         count: 10,
-      },
+      }**/,
       chainId: 11155111,
-      url: `https://sepolia.infura.io/v3/${INFURA_API_KEY}`,
+      url: `https://sepolia.infura.io/v3/`,
     },
   },
   paths: {
