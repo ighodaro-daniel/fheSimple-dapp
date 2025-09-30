@@ -2,7 +2,8 @@
 
 A solidity based smart contract lottery that implement FHE which focuses on privacy
 - owner can set a lottery number by inputing the uint data types  which is then converted to euint data types,  this data types  encrypts the uint data type on the blockchain 
-
+- participant can input data which is also encrypted
+- finally the owner decrypt the participant input data and compare with the lottery number to figure the winner(s)
 ## Quick Start
 
 For detailed instructions see:
